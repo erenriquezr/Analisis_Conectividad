@@ -41,7 +41,7 @@ Código distribuido bajo licencia MIT
 
 Autor: Edgar Rodrigo Enríquez Rosero
 
-Proyecto: Métodos cuantitativos – Parte 2
+Proyecto: Métodos cuantitativos – Final
 
 Entorno: Google Colab/Python – Jupyter Notebook
 
@@ -50,6 +50,3 @@ Doctorado en T.I - UNAD 2026
 ## Metodología de análisis
 El notebook denominado Fase_Final_MetodosCuantitativos.ipynb, ejecuta estadísticas como medidas de tendencia central: Media, Mediana y Moda Medidas de dispersión: Desviación estándar, Rango intercuartílico — IQR, MAD y en la sección posterior se realiza un análisis de visualización científica con modelos y métodos avanzados para el análisis de datos.
 Asimismo se incluye un análisis de 3 métodos: Comparación no paramétrica entre grupos Kruskal-Wallis y Mann-Whitney U para contrastar velocidades entre macro-categorías tecnológicas ante distribuciones fuertemente asimétricas, la Regresión lineal múltiple con errores estándar robustos, aislando el efecto del tipo de tecnología frente a municipio, segmento, trimestre y volumen de accesos y por útlimo un análisis de Regresión logística binaria para estimar la probabilidad de alcanzar banda ancha de alta velocidad según la tecnología de acceso.
-
-
-Regresión logística. Random Forest. Gradient Boosting. La evaluación contempla métricas de clasificación, validación cruzada y procedimientos estadísticos para comparar el desempeño de los modelos.

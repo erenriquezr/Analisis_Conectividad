@@ -6,8 +6,10 @@ El análisis cuantitativo desarrollado en el notebook emplea medidas de tendenci
 
 ## Datasets Utilizados
 Nombre: conectividad.xlsx y Proveedores_Internet.xlsx
+
 Muestra: 2264 registros distribuidos en 3 municipios productores de café del departamento de Nariño
-Referencia: Datos de conectividad y caracterización de proveedores, tecnologías, velocidad y uso de Internet en los 3 municipios seleccionados.
+
+Referencia: Datos de conectividad y caracterización de proveedores, tecnologías, velocidad y uso de Internet en los 3 municipios seleccionados, provenientes del portal de datos abiertos en Colombia: www.datos.gov.co
 
 ## Instrucciones de Ejecución
 Desde Google Colab:

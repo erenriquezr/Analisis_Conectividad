@@ -15,7 +15,7 @@ Referencia: Datos de conectividad y caracterización de proveedores, tecnología
 ## Desde Google Colab:
 * Descargar el repositorio.
 * Subir al drive de google el datasets conectividad.xlsx y Proveedores_Internet.xlsx
-* subir en colab el notebook mediante: Archivo --> Subir cuaderno y escoger el archivo Fase2_MetodosCuantitativos.ipynb o Fase2Parte2.ipynb
+* subir en colab el notebook mediante: Archivo --> Subir cuaderno y escoger el archivo Fase_Final_MetodosCuantitativos.ipynb
 * Ejecutar el notebook completo
 ## Desde entorno local (Linux):
 * Instalar Python y Jupyter Notebook.
@@ -25,6 +25,7 @@ Referencia: Datos de conectividad y caracterización de proveedores, tecnología
 * Abrir el entorno Jupyter e iniciar el notebook ubicado en /notebooks/Fase2Parte2.ipynb.
 * Reiniciar el kernel y ejecutar todas las celdas secuencialmente.
 ## Estructura del repositorio
+```text 
 /
 ├── README.md
 ├── requirements.txt
@@ -34,7 +35,7 @@ Referencia: Datos de conectividad y caracterización de proveedores, tecnología
 │   └── Proveedores_Internet.xlsx
 └── notebooks/
     ├── Fase_Final_MetodosCuantitativos.ipynb
- 
+ ```
 ## Licencia y autoría
 Código distribuido bajo licencia MIT
 

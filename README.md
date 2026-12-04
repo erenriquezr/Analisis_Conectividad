@@ -12,18 +12,18 @@ Muestra: 2264 registros distribuidos en 3 municipios productores de café del de
 Referencia: Datos de conectividad y caracterización de proveedores, tecnologías, velocidad y uso de Internet en los 3 municipios seleccionados, provenientes del portal de datos abiertos en Colombia: www.datos.gov.co
 
 ## Instrucciones de Ejecución
-Desde Google Colab:
-Descargar el repositorio.
-Subir al drive de google el dataset con extensión .csv
-subir en colab el notebook mediante: Archivo --> Subir cuaderno y escoger el archivo Fase2_MetodosCuantitativos.ipynb o Fase2Parte2.ipynb
-Ejecutar el notebook completo
-Desde entorno local (Linux):
-Instalar Python y Jupyter Notebook.
-Instalar dependencias mediante la instrucción pip install -r requirements.txt
-Clonar el repositorio.
-Instalar las dependencias exactas: pip install -r requirements.txt
-Abrir el entorno Jupyter e iniciar el notebook ubicado en /notebooks/Fase2Parte2.ipynb.
-Reiniciar el kernel y ejecutar todas las celdas secuencialmente.
+## Desde Google Colab:
+* Descargar el repositorio.
+* Subir al drive de google el datasets conectividad.xlsx y Proveedores_Internet.xlsx
+* subir en colab el notebook mediante: Archivo --> Subir cuaderno y escoger el archivo Fase2_MetodosCuantitativos.ipynb o Fase2Parte2.ipynb
+* Ejecutar el notebook completo
+## Desde entorno local (Linux):
+* Instalar Python y Jupyter Notebook.
+* Instalar dependencias mediante la instrucción pip install -r requirements.txt
+* Clonar el repositorio.
+* Instalar las dependencias exactas: pip install -r requirements.txt
+* Abrir el entorno Jupyter e iniciar el notebook ubicado en /notebooks/Fase2Parte2.ipynb.
+* Reiniciar el kernel y ejecutar todas las celdas secuencialmente.
 ## Estructura del repositorio
 /
 ├── README.md

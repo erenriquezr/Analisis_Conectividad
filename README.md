@@ -22,7 +22,7 @@ Referencia: Datos de conectividad y caracterización de proveedores, tecnología
 * Instalar dependencias mediante la instrucción pip install -r requirements.txt
 * Clonar el repositorio.
 * Instalar las dependencias exactas: pip install -r requirements.txt
-* Abrir el entorno Jupyter e iniciar el notebook ubicado en /notebooks/Fase2Parte2.ipynb.
+* Abrir el entorno Jupyter e iniciar el notebook ubicado en /notebooks/Fase_Final_MetodosCuantitativos.ipynb
 * Reiniciar el kernel y ejecutar todas las celdas secuencialmente.
 ## Estructura del repositorio
 ```text 
